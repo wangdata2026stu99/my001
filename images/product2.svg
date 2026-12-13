@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#8F1A12"/>
+  <circle cx="480" cy="80" r="120" fill="#B9261C" opacity=".5"/>
+  <circle cx="90" cy="380" r="90" fill="#B9261C" opacity=".4"/>
+  <!-- 书签 -->
+  <g transform="translate(300,60)">
+    <path d="M-60 0 h120 v250 l-60 -45 l-60 45 z" fill="#B9261C" stroke="#D9A441" stroke-width="5"/>
+    <path d="M0 55 L9.2 78 L33.5 78.6 L13.7 93.6 L20.9 117.4 L0 103.5 L-20.9 117.4 L-13.7 93.6 L-33.5 78.6 L-9.2 78 Z" fill="#D9A441"/>
+    <text y="165" text-anchor="middle" font-family="STSong,serif" font-size="22" fill="#FAF6EF" letter-spacing="6">长征</text>
+    <g stroke="#EFCB8A" stroke-width="2" opacity=".8">
+      <path d="M-35 190 h70 M-35 205 h70"/>
+    </g>
+    <!-- 流苏 -->
+    <path d="M0 250 v50" stroke="#D9A441" stroke-width="4"/>
+    <g stroke="#D9A441" stroke-width="3">
+      <path d="M-14 252 l-8 52 M0 255 v55 M14 252 l8 52"/>
+    </g>
+  </g>
+  <text x="300" y="415" text-anchor="middle" font-family="STSong,serif" font-size="24" fill="#EFCB8A" letter-spacing="6">红星铜艺书签</text>
+</svg>
