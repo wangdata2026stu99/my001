@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#2B2622"/>
+  <circle cx="100" cy="360" r="110" fill="#3A322C"/>
+  <!-- 校园研学 -->
+  <g transform="translate(300,215)">
+    <!-- 旗帜 -->
+    <rect x="-8" y="-140" width="6" height="200" fill="#D9A441"/>
+    <path d="M-2 -138 q70 -14 110 12 q-50 16 -110 26z" fill="#B9261C"/>
+    <path d="M30 -128 l4.5 10.4 11.3.5 -8.5 7.4 2.8 11 -10 -6 -10 6 2.8 -11 -8.5 -7.4 11.3 -.5z" fill="#D9A441"/>
+    <!-- 三个学生 -->
+    <g>
+      <circle cx="-80" cy="20" r="24" fill="#F2C79B"/>
+      <path d="M-104 12 a24 24 0 0 1 48 0z" fill="#4A5D3A"/>
+      <rect x="-96" y="44" width="32" height="52" rx="10" fill="#B9261C"/>
+      <circle cx="60" cy="24" r="24" fill="#F2C79B"/>
+      <path d="M36 16 a24 24 0 0 1 48 0z" fill="#2B2622"/>
+      <rect x="44" y="48" width="32" height="52" rx="10" fill="#4A5D3A"/>
+      <circle cx="-10" cy="40" r="24" fill="#F2C79B"/>
+      <path d="M-34 32 a24 24 0 0 1 48 0z" fill="#4A5D3A"/>
+      <rect x="-26" y="64" width="32" height="52" rx="10" fill="#D9A441"/>
+    </g>
+  </g>
+  <path d="M0 370 Q300 340 600 370 L600 440 L0 440 Z" fill="#1E1713"/>
+  <text x="300" y="412" text-anchor="middle" font-family="STSong,serif" font-size="22" fill="#EFCB8A" letter-spacing="6">校园红色研学合作</text>
+</svg>

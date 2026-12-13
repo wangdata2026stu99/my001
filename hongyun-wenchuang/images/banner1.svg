@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5E130C"/>
+      <stop offset=".55" stop-color="#96211A"/>
+      <stop offset="1" stop-color="#C33A26"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2C979"/>
+      <stop offset="1" stop-color="#D9A441"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#sky)"/>
+  <circle cx="1180" cy="200" r="130" fill="url(#sun)" opacity=".95"/>
+  <circle cx="1180" cy="200" r="170" fill="none" stroke="rgba(242,201,121,.35)" stroke-width="2"/>
+  <circle cx="1180" cy="200" r="210" fill="none" stroke="rgba(242,201,121,.18)" stroke-width="1.5"/>
+  <!-- 远山 -->
+  <path d="M0 420 Q200 330 420 400 T840 380 T1600 360 L1600 640 L0 640 Z" fill="#7A150E" opacity=".8"/>
+  <path d="M0 480 Q260 400 520 470 T1080 450 T1600 430 L1600 640 L0 640 Z" fill="#4A0E08"/>
+  <!-- 长城剪影 -->
+  <g fill="#3A0B06">
+    <rect x="180" y="388" width="46" height="60"/>
+    <rect x="172" y="380" width="62" height="14"/>
+    <rect x="420" y="398" width="40" height="52"/>
+    <rect x="413" y="391" width="54" height="12"/>
+    <path d="M226 410 Q320 380 413 408 L413 424 Q320 398 226 428 Z"/>
+  </g>
+  <!-- 群山飞鸟 -->
+  <g stroke="#2B2622" stroke-width="3" fill="none" opacity=".6">
+    <path d="M720 180 q12 -12 24 0 q12 -12 24 0"/>
+    <path d="M790 150 q10 -10 20 0 q10 -10 20 0"/>
+    <path d="M660 140 q8 -8 16 0 q8 -8 16 0"/>
+  </g>
+  <!-- 红旗 -->
+  <g>
+    <rect x="1300" y="240" width="8" height="210" fill="#2B2622"/>
+    <path d="M1308 245 Q1400 230 1460 260 Q1400 275 1308 300 Z" fill="#B9261C"/>
+    <path d="M1330 252 l5 12 13 1 -10 9 3 13 -11 -7 -11 7 3 -13 -10 -9 13 -1z" fill="#D9A441"/>
+  </g>
+  <!-- 星光点缀 -->
+  <g fill="#F2C979">
+    <circle cx="300" cy="140" r="3" opacity=".8"/>
+    <circle cx="520" cy="90" r="2" opacity=".6"/>
+    <circle cx="880" cy="120" r="2.5" opacity=".7"/>
+    <circle cx="1020" cy="80" r="2" opacity=".5"/>
+    <circle cx="200" cy="260" r="2" opacity=".5"/>
+  </g>
+  <!-- 底部祥云纹 -->
+  <path d="M0 600 Q100 570 200 600 T400 600 T600 600 T800 600 T1000 600 T1200 600 T1400 600 T1600 600 L1600 640 L0 640 Z" fill="#3A0B06" opacity=".85"/>
+</svg>

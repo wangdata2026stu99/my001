@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A150E"/>
+      <stop offset=".6" stop-color="#B9261C"/>
+      <stop offset="1" stop-color="#D95448"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#bg3)"/>
+  <circle cx="380" cy="170" r="110" fill="#EFCB8A" opacity=".9"/>
+  <!-- 研学路线曲线 -->
+  <path d="M100 480 Q400 380 700 440 T1300 400 T1600 420" stroke="#EFCB8A" stroke-width="3" fill="none" stroke-dasharray="12 10" opacity=".85"/>
+  <g fill="#D9A441">
+    <circle cx="100" cy="480" r="10"/>
+    <circle cx="700" cy="440" r="10"/>
+    <circle cx="1300" cy="400" r="10"/>
+  </g>
+  <!-- 地点标记 -->
+  <g>
+    <path d="M700 380 c-22 0 -38 16 -38 36 0 26 38 58 38 58 s38 -32 38 -58 c0 -20 -16 -36 -38 -36z" fill="#FAF6EF"/>
+    <circle cx="700" cy="416" r="14" fill="#B9261C"/>
+  </g>
+  <!-- 山脉 -->
+  <path d="M0 520 Q300 430 600 500 T1200 470 T1600 490 L1600 640 L0 640 Z" fill="#8F1A12" opacity=".85"/>
+  <path d="M0 580 Q350 510 700 560 T1600 540 L1600 640 L0 640 Z" fill="#5E130C"/>
+  <!-- 五角星群 -->
+  <g fill="#F2C979">
+    <path d="M1150 120 l7 17 18 2 -13 12 4 18 -16 -9 -16 9 4 -18 -13 -12 18 -2z"/>
+    <path d="M1250 200 l5 12 13 1 -10 9 3 13 -11 -7 -11 7 3 -13 -10 -9 13 -1z" opacity=".8"/>
+    <path d="M1080 220 l4 10 11 1 -8 8 2 11 -9 -6 -9 6 2 -11 -8 -8 11 -1z" opacity=".7"/>
+  </g>
+  <!-- 帐篷/研学营 -->
+  <g transform="translate(1330,470)">
+    <path d="M0 70 L45 0 L90 70 Z" fill="#3A0B06"/>
+    <path d="M45 0 L90 70 L60 70 L45 40 Z" fill="#2B0805"/>
+    <rect x="40" y="42" width="10" height="28" fill="#D9A441" opacity=".9"/>
+  </g>
+</svg>

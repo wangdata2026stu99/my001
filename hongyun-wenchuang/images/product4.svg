@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#2B2622"/>
+  <circle cx="110" cy="90" r="110" fill="#3A322C"/>
+  <circle cx="520" cy="360" r="120" fill="#3A322C"/>
+  <!-- 笔记本 -->
+  <g transform="translate(300,205)">
+    <rect x="-110" y="-130" width="220" height="270" rx="10" fill="#B9261C"/>
+    <rect x="-110" y="-130" width="220" height="270" rx="10" fill="none" stroke="#D9A441" stroke-width="4"/>
+    <rect x="-110" y="-130" width="26" height="270" fill="#8F1A12"/>
+    <rect x="-70" y="-90" width="150" height="4" fill="#D9A441" opacity=".7"/>
+    <path d="M5 -30 L15.8 1.1 L48.3 1.9 L22.4 21.7 L32 53.1 L5 35.5 L-22 53.1 L-12.4 21.7 L-38.3 1.9 L-5.8 1.1 Z" fill="#D9A441"/>
+    <text x="20" y="105" text-anchor="middle" font-family="STSong,serif" font-size="26" fill="#FAF6EF" letter-spacing="6">学习笔记</text>
+    <!-- 绑带 -->
+    <rect x="84" y="-130" width="8" height="270" fill="#D9A441"/>
+  </g>
+  <text x="300" y="412" text-anchor="middle" font-family="STSong,serif" font-size="24" fill="#EFCB8A" letter-spacing="6">初心手账笔记本</text>
+</svg>

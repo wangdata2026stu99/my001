@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#8F1A12"/>
+  <circle cx="500" cy="340" r="120" fill="#B9261C" opacity=".55"/>
+  <!-- 博物馆展陈 -->
+  <g transform="translate(300,210)">
+    <path d="M-190 -110 L0 -180 L190 -110 Z" fill="#FAF6EF" stroke="#D9A441" stroke-width="4"/>
+    <rect x="-165" y="-110" width="330" height="210" fill="#F3EBDD" stroke="#D9A441" stroke-width="4"/>
+    <g fill="#8F1A12">
+      <rect x="-140" y="-80" width="26" height="180"/>
+      <rect x="-60" y="-80" width="26" height="180"/>
+      <rect x="34" y="-80" width="26" height="180"/>
+      <rect x="114" y="-80" width="26" height="180"/>
+    </g>
+    <rect x="-165" y="100" width="330" height="18" fill="#B9261C"/>
+    <path d="M0 -150 L8 -136 L23.6 -135 L12.5 -125.4 L15.8 -110.4 L0 -118.4 L-15.8 -110.4 L-12.5 -125.4 L-23.6 -135 L-8 -136 Z" fill="#B9261C"/>
+  </g>
+  <text x="300" y="408" text-anchor="middle" font-family="STSong,serif" font-size="22" fill="#EFCB8A" letter-spacing="6">纪念馆文创开发</text>
+</svg>

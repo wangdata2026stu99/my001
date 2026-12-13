@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <!--
+    红韵文创 · 品牌宣传片（自动播放 SVG 动画影片）
+    总时长 16 秒，循环播放，共 4 个场景：
+    0-4s 品牌亮相 | 4-8s 品牌理念 | 8-12s 核心业务 | 12-16s 品牌口号
+  -->
+  <defs>
+    <linearGradient id="pvbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A0B06"/>
+      <stop offset=".55" stop-color="#8F1A12"/>
+      <stop offset="1" stop-color="#B9261C"/>
+    </linearGradient>
+    <radialGradient id="pvglow" cx=".5" cy=".45" r=".7">
+      <stop offset="0" stop-color="#D9A441" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#D9A441" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#pvbg)"/>
+  <rect width="1280" height="720" fill="url(#pvglow)"/>
+
+  <!-- 背景装饰圆环（缓慢呼吸动画） -->
+  <g fill="none" stroke="rgba(217,164,65,.35)">
+    <circle cx="640" cy="360" r="240" stroke-width="1.5">
+      <animate attributeName="r" values="240;260;240" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".35;.15;.35" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="360" r="320" stroke-width="1">
+      <animate attributeName="r" values="320;345;320" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".2;.08;.2" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g fill="#EFCB8A" opacity=".5">
+    <circle cx="240" cy="160" r="4">
+      <animate attributeName="cy" values="160;140;160" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="180" r="5">
+      <animate attributeName="cy" values="180;150;180" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="180" cy="560" r="3">
+      <animate attributeName="cy" values="560;540;560" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="540" r="4">
+      <animate attributeName="cy" values="540;515;540" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ===== 场景 1：品牌亮相（0-4s） ===== -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
+      values="0;1;1;0;0" keyTimes="0;0.031;0.218;0.25;1"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite"
+        values="0 24;0 0;0 0;0 24;0 24" keyTimes="0;0.031;0.218;0.25;1"/>
+      <g transform="translate(640,300)">
+        <circle r="90" fill="#B9261C" stroke="#D9A441" stroke-width="5"/>
+        <circle r="74" fill="none" stroke="rgba(239,203,138,.6)" stroke-width="2" stroke-dasharray="5 7"/>
+        <path d="M0 -46 L10.8 -14.9 L43.3 -14.1 L17.4 5.7 L27 37.1 L0 19.5 L-27 37.1 L-17.4 5.7 L-43.3 -14.1 L-10.8 -14.9 Z" fill="#D9A441"/>
+      </g>
+      <text x="640" y="465" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="52" font-weight="bold" fill="#FAF6EF" letter-spacing="16">红韵文创</text>
+      <text x="640" y="515" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#EFCB8A" letter-spacing="8">RED HERITAGE CULTURE</text>
+    </g>
+  </g>
+
+  <!-- ===== 场景 2：品牌理念（4-8s） ===== -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
+      values="0;0;1;1;0;0" keyTimes="0;0.25;0.281;0.468;0.5;1"/>
+    <text x="640" y="330" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="46" fill="#FAF6EF" letter-spacing="10">让红色文化</text>
+    <text x="640" y="410" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="46" fill="#FAF6EF" letter-spacing="10">融入<tspan fill="#EFCB8A">美好生活</tspan></text>
+    <rect x="590" y="450" width="100" height="4" fill="#D9A441"/>
+  </g>
+
+  <!-- ===== 场景 3：核心业务（8-12s） ===== -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
+      values="0;0;1;1;0;0" keyTimes="0;0.5;0.531;0.718;0.75;1"/>
+    <text x="640" y="230" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="34" fill="#EFCB8A" letter-spacing="8">—— 核心业务 ——</text>
+    <g font-family="Microsoft YaHei,sans-serif" font-size="26" fill="#FAF6EF" text-anchor="middle">
+      <g transform="translate(320,330)">
+        <circle r="52" fill="rgba(217,164,65,.15)" stroke="#D9A441" stroke-width="2"/>
+        <text y="10" font-size="34" fill="#D9A441">✦</text>
+        <text y="100" letter-spacing="4">文创产品设计</text>
+      </g>
+      <g transform="translate(533,330)">
+        <circle r="52" fill="rgba(217,164,65,.15)" stroke="#D9A441" stroke-width="2"/>
+        <text y="10" font-size="34" fill="#D9A441">✿</text>
+        <text y="100" letter-spacing="4">红色 IP 运营</text>
+      </g>
+      <g transform="translate(747,330)">
+        <circle r="52" fill="rgba(217,164,65,.15)" stroke="#D9A441" stroke-width="2"/>
+        <text y="10" font-size="34" fill="#D9A441">❋</text>
+        <text y="100" letter-spacing="4">非遗手作工坊</text>
+      </g>
+      <g transform="translate(960,330)">
+        <circle r="52" fill="rgba(217,164,65,.15)" stroke="#D9A441" stroke-width="2"/>
+        <text y="10" font-size="34" fill="#D9A441">✪</text>
+        <text y="100" letter-spacing="4">红色研学服务</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===== 场景 4：品牌口号（12-16s） ===== -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.75;0.781;0.97;1"/>
+    <text x="640" y="330" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="50" font-weight="bold" fill="#FAF6EF" letter-spacing="12">传承红色基因</text>
+    <text x="640" y="415" text-anchor="middle" font-family="STSong,SimSun,serif" font-size="50" font-weight="bold" fill="#EFCB8A" letter-spacing="12">讲好中国故事</text>
+    <text x="640" y="480" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="18" fill="rgba(250,246,239,.7)" letter-spacing="6">红韵文创 · 红色文化创意产品服务平台</text>
+  </g>
+
+  <!-- 顶部/底部电影黑边 -->
+  <rect width="1280" height="54" fill="#000" opacity=".85"/>
+  <rect y="666" width="1280" height="54" fill="#000" opacity=".85"/>
+  <text x="60" y="700" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="rgba(239,203,138,.8)" letter-spacing="3">红韵文创 · 品牌宣传片</text>
+  <text x="1220" y="700" text-anchor="end" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="rgba(239,203,138,.8)" letter-spacing="2">16s · 循环播放</text>
+</svg>

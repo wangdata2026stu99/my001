@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#F3EBDD"/>
+  <rect x="0" y="330" width="600" height="110" fill="#E2D3B8"/>
+  <!-- 帆布袋 -->
+  <g transform="translate(300,215)">
+    <path d="M-105 -60 L-95 125 L95 125 L105 -60 Z" fill="#FAF6EF" stroke="#8F1A12" stroke-width="5"/>
+    <path d="M-62 -60 Q-58 -130 0 -130 Q58 -130 62 -60" fill="none" stroke="#8F1A12" stroke-width="8"/>
+    <path d="M0 -15 L10.8 16.1 L43.3 16.9 L17.4 36.7 L27 68.1 L0 50.5 L-27 68.1 L-17.4 36.7 L-43.3 16.9 L-10.8 16.1 Z" fill="#B9261C"/>
+    <text y="105" text-anchor="middle" font-family="STSong,serif" font-size="20" fill="#8F1A12" letter-spacing="5">为人民服务</text>
+  </g>
+  <text x="300" y="408" text-anchor="middle" font-family="STSong,serif" font-size="24" fill="#8F1A12" letter-spacing="6">红色经典帆布包</text>
+</svg>

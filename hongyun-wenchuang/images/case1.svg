@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#6E1710"/>
+  <circle cx="300" cy="200" r="150" fill="#8F1A12" opacity=".7"/>
+  <!-- 礼盒 -->
+  <g transform="translate(300,230)">
+    <rect x="-90" y="-50" width="180" height="120" rx="8" fill="#FAF6EF"/>
+    <rect x="-90" y="-50" width="180" height="120" rx="8" fill="none" stroke="#D9A441" stroke-width="4"/>
+    <rect x="-102" y="-78" width="204" height="34" rx="8" fill="#B9261C" stroke="#D9A441" stroke-width="3"/>
+    <rect x="-14" y="-78" width="28" height="148" fill="#B9261C"/>
+    <path d="M-14 -78 q-30 -34 -52 -12 q-16 18 24 12 M14 -78 q30 -34 52 -12 q16 18 -24 12" fill="none" stroke="#D9A441" stroke-width="6"/>
+    <path d="M0 -10 L7.5 8.2 L26.7 8.7 L11.4 19.9 L16.6 38.3 L0 28 L-16.6 38.3 L-11.4 19.9 L-26.7 8.7 L-7.5 8.2 Z" fill="#B9261C"/>
+    <text y="55" text-anchor="middle" font-family="STSong,serif" font-size="15" fill="#8F1A12" letter-spacing="3">建党百年纪念礼盒</text>
+  </g>
+  <text x="300" y="408" text-anchor="middle" font-family="STSong,serif" font-size="22" fill="#EFCB8A" letter-spacing="6">政务纪念礼定制</text>
+</svg>
