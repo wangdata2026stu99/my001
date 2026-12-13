@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - 红韵文创</title>
+  <meta name="description" content="红韵文创定制咨询与业务合作，提交需求表单，我们将在一个工作日内回复">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="红韵文创标志">
+        <span class="txt">红韵文创<small>RED HERITAGE CULTURE</small></span>
+      </a>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="products.html">文创产品</a></li>
+          <li><a href="culture.html">红色文化</a></li>
+          <li><a href="cases.html">合作案例</a></li>
+          <li><a href="news.html">资讯动态</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html" class="active">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div>
+      <h1>联系我们</h1>
+      <p>定制咨询 · 合作共赢</p>
+      <div class="crumb"><a href="index.html">首页</a> / 联系我们</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="en">Contact Us</div>
+        <h2>定制<span>咨询</span></h2>
+        <div class="line"></div>
+        <p>填写下方表单，告诉我们您的需求，专属顾问将在一个工作日内与您联系</p>
+      </div>
+
+      <div class="form-wrap">
+        <!-- 联系信息 -->
+        <div class="form-info reveal">
+          <h3>期待与您的每一次<span style="color:var(--red)">相遇</span></h3>
+          <p>无论是文创产品定制、IP 授权合作，还是红色研学预约，都欢迎随时与我们联系。</p>
+          <div class="line-item">
+            <div class="ic">⌂</div>
+            <div><b>公司地址</b><span>江西省南昌市红谷滩新区文创产业园 8 栋</span></div>
+          </div>
+          <div class="line-item">
+            <div class="ic">☏</div>
+            <div><b>服务热线</b><span>0791-8888-6666（周一至周五 9:00 - 18:00）</span></div>
+          </div>
+          <div class="line-item">
+            <div class="ic">✉</div>
+            <div><b>电子邮箱</b><span>service@hongyun.cn</span></div>
+          </div>
+          <div class="line-item">
+            <div class="ic">✧</div>
+            <div><b>商务合作</b><span>bd@hongyun.cn（IP 授权 / 批量采购）</span></div>
+          </div>
+        </div>
+
+        <!-- 定制咨询表单 -->
+        <div class="form-card reveal">
+          <form id="consultForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">您的姓名 <i>*</i></label>
+                <input type="text" id="name" name="name" placeholder="请输入姓名">
+                <span class="form-err" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="tel">联系电话 <i>*</i></label>
+                <input type="tel" id="tel" name="tel" placeholder="请输入 11 位手机号">
+                <span class="form-err" id="err-tel"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">电子邮箱 <i>*</i></label>
+              <input type="email" id="email" name="email" placeholder="example@mail.com">
+              <span class="form-err" id="err-email"></span>
+            </div>
+            <div class="form-group">
+              <label>咨询类型 <i>*</i></label>
+              <div class="checks">
+                <label><input type="radio" name="type" value="产品定制"> 产品定制</label>
+                <label><input type="radio" name="type" value="IP授权"> IP 授权</label>
+                <label><input type="radio" name="type" value="研学预约"> 研学预约</label>
+                <label><input type="radio" name="type" value="其他合作"> 其他合作</label>
+              </div>
+              <span class="form-err" id="err-type"></span>
+            </div>
+            <div class="form-group">
+              <label>关注的产品品类（可多选）</label>
+              <div class="checks">
+                <label><input type="checkbox" name="fav" value="纪念收藏"> 纪念收藏</label>
+                <label><input type="checkbox" name="fav" value="文房雅集"> 文房雅集</label>
+                <label><input type="checkbox" name="fav" value="国潮生活"> 国潮生活</label>
+                <label><input type="checkbox" name="fav" value="潮玩手办"> 潮玩手办</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="msg">需求描述 <i>*</i></label>
+              <textarea id="msg" name="msg" placeholder="请简要描述您的需求，如：单位名称、采购数量、期望交付时间等（不少于 10 个字）"></textarea>
+              <span class="form-err" id="err-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-red" style="width:100%">提交咨询</button>
+            <div class="form-ok" id="formOk">
+              ✔ 提交成功！感谢您的咨询，我们的专属顾问将在一个工作日内与您联系。
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <div class="f-logo">
+            <img src="images/logo.svg" alt="红韵文创标志">
+            <b>红韵文创</b>
+          </div>
+          <p>红韵文创是专注红色文化创意产业的综合服务平台，业务涵盖文创产品设计开发、红色 IP 运营、非遗手作工坊与红色研学服务，致力于让红色文化融入当代生活。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="products.html">文创产品</a></li>
+            <li><a href="culture.html">红色文化</a></li>
+            <li><a href="cases.html">合作案例</a></li>
+            <li><a href="news.html">资讯动态</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>服务支持</h4>
+          <ul>
+            <li><a href="contact.html">定制咨询</a></li>
+            <li><a href="about.html">品牌介绍</a></li>
+            <li><a href="about.html">发展历程</a></li>
+            <li><a href="contact.html">加入我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系方式</h4>
+          <ul class="contact">
+            <li>地址：江西省南昌市红谷滩新区文创产业园 8 栋</li>
+            <li>电话：0791-8888-6666</li>
+            <li>邮箱：service@hongyun.cn</li>
+            <li>时间：周一至周五 9:00 - 18:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">© 2026 红韵文创 · 红色文化创意产品服务平台 版权所有 | 赣ICP备2026008888号</div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="返回顶部">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+  <script>
+  /* 压缩包内直接打开时的友好提示：检测外部样式表是否生效 */
+  window.addEventListener('load', function () {
+    if (window.getComputedStyle(document.body).backgroundColor !== 'rgb(250, 246, 239)') {
+      var d = document.createElement('div');
+      d.style.cssText = 'position:fixed;top:0;left:0;right:0;bottom:0;z-index:99999;background:#8F1A12;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Microsoft YaHei,sans-serif;padding:40px';
+      d.innerHTML = '<div style="max-width:560px"><div style="font-size:64px;margin-bottom:16px">⚠</div><div style="font-size:26px;font-weight:bold;margin-bottom:16px">网站样式未能加载</div><div style="font-size:16px;line-height:2">您当前是在压缩包内直接打开网页。<br>请先<b>右键压缩包，选择"解压到当前文件夹"</b>，<br>然后双击解压后文件夹中的 <b>index.html</b> 即可正常浏览。</div></div>';
+      document.body.appendChild(d);
+    }
+  });
+  </script>
+</body>
+</html>
